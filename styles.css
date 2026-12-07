@@ -308,6 +308,26 @@ article + article { margin-top: 20px; }
 .pub p { font-size: 14.5px; color: var(--body); }
 .pub small { padding-top: 2px; font-variant-numeric: tabular-nums; }
 
+/* Personal */
+.personal-text {
+  font-size: 15px;
+  line-height: 1.68;
+  color: var(--body);
+  max-width: 68ch;
+  margin-bottom: 16px;
+}
+
+.personal-photo {
+  width: min(100%, 380px);
+  margin: 0;
+}
+
+.personal-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 footer {
   padding: 18px 0 36px;
   border-top: 1px solid var(--rule);
