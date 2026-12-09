@@ -1,6 +1,6 @@
 # Huasheng Lin — Research Overview
 
-Live site: **https://huashenglin97-glitch.github.io/**
+Live site: **https://lin-huasheng.github.io/**
 
 A minimal, low-key bilingual (`EN` / `中文`) overview of our ongoing work across the building lifecycle — focusing on vision and conceptual illustrations without implementation details:
 
