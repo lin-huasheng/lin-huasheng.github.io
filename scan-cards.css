@@ -11,3 +11,20 @@
 @media (max-width: 620px) {
   .project .gif-grid { grid-template-columns: 1fr; }
 }
+@media (min-width: 621px) {
+  .project .gif-grid {
+    --frame-height: clamp(96px, calc(50svh - 116px), 236px);
+    max-width: calc(var(--frame-height) * 3.55 + 20px);
+    margin-inline: auto;
+    gap: 14px 20px;
+  }
+  .project .gif-grid-light {
+    max-width: max(660px, calc(var(--frame-height) * 2.67 + 20px));
+    --frame-height: clamp(96px, calc(50svh - 116px), 286px);
+  }
+  .project .gif-card img {
+    max-height: var(--frame-height);
+    object-fit: contain;
+  }
+  .gif-card figcaption { line-height: 1.42; margin-top: 5px; }
+}
