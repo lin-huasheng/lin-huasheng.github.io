@@ -1,0 +1,8 @@
+.motion-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:16px auto 8px;max-width:760px}
+.motion-grid figure {margin:0}
+.motion-grid video {aspect-ratio:auto;width:100%;border-radius:5px;background:#f4f6f8}
+#experiment {grid-template-columns:1fr}
+#experiment video {aspect-ratio:16/9}
+#timber video {aspect-ratio:4/3}
+#terrain video {aspect-ratio:560/316}
+@media(max-width:600px){.motion-grid {grid-template-columns:1fr}}
